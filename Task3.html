@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz & Joke App</title>
+  <link rel="stylesheet" href="task3.css">
+</head>
+
+<body>
+  <!-- Header with logo -->
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/1604/1604384.png" alt="Logo" />
+    <h1>Quiz & Joke Web App</h1>
+  </header>
+
+  <!-- Main Content: Quiz + Joke -->
+  <div class="container">
+
+    <!-- Quiz Section -->
+    <div class="card">
+      <h2>🧠 Take the Quiz</h2>
+      <h3 id="question">Loading question...</h3>
+      <div class="option"><input type="radio" name="answer" value="a"> <span id="a_text">A</span></div>
+      <div class="option"><input type="radio" name="answer" value="b"> <span id="b_text">B</span></div>
+      <div class="option"><input type="radio" name="answer" value="c"> <span id="c_text">C</span></div>
+      <div class="option"><input type="radio" name="answer" value="d"> <span id="d_text">D</span></div>
+      
+      <button onclick="submitAnswer()">Submit Answer</button>
+      <div class="score" id="scoreBox"></div>
+    </div>
+
+    <!-- Joke Section -->
+    <div class="card">
+      <h2>😂 Random Joke Generator</h2>
+      <div id="joke">Click the button below to load a joke!</div>
+      <button onclick="getJoke()">Get Joke</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Quiz & Joke App | Developed during Internship at ApexPlanet Software Pvt. Ltd.
+  </footer>
+
+  <!-- JavaScript Section -->
+<script src="Task3.js"></script>
+
+</body>
+</html>
